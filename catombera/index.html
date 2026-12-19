@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catombera</title><meta name="description" content="Catombera – app per le finanze personali per iPhone e Apple Watch.">
+<style>
+:root{--verde:#1A9B59;--oro:#F6B92B;--testo:#1d2a22;--tenue:#5d6b63;--sfondo:#f6f8f6}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--testo);background:var(--sfondo);line-height:1.55}
+header{background:var(--verde);color:#fff}
+.barra{max-width:820px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff;text-decoration:none}
+.moneta{width:14px;height:14px;border-radius:50%;background:var(--oro);display:inline-block}
+nav a{color:#fff;text-decoration:none;margin-right:14px;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+select{margin-left:auto;border-radius:8px;border:0;padding:5px 8px;font:inherit}
+main{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:30px;margin:.2em 0 .4em}h2{font-size:19px;margin:1.6em 0 .3em;color:var(--verde)}
+.tag{font-size:19px;color:var(--tenue)}
+.scheda{background:#fff;border-radius:16px;padding:18px 22px;box-shadow:0 1px 3px rgba(0,0,0,.06);margin:18px 0}
+.data{color:var(--tenue);font-size:14px}
+a{color:var(--verde)}
+footer{max-width:820px;margin:0 auto;padding:0 20px 40px;color:var(--tenue);font-size:14px}
+[data-lang]{display:none}
+html:not(.js) [data-lang="it"],html:not(.js) [data-lang="en"]{display:block}
+</style>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var L=["it", "en", "de", "fr", "es", "pt-PT", "nl"], q=new URLSearchParams(location.search).get('lang');
+  var pick=function(c){c=(c||'').toLowerCase();if(c.indexOf('pt')==0)return 'pt-PT';c=c.slice(0,2);return L.indexOf(c)>=0?c:null};
+  var l=pick(q)||pick(localStorage.getItem('lingua'))||pick(navigator.language)||'en';
+  function mostra(l){document.querySelectorAll('[data-lang]').forEach(function(e){e.style.display=e.getAttribute('data-lang')==l?'block':'none'});
+    document.documentElement.lang=l;var s=document.getElementById('lingua');if(s)s.value=l;
+    document.querySelectorAll('nav a').forEach(function(a){a.href=a.getAttribute('data-href')+'?lang='+l});}
+  document.addEventListener('DOMContentLoaded',function(){mostra(l);document.getElementById('lingua').addEventListener('change',function(e){l=e.target.value;localStorage.setItem('lingua',l);mostra(l)})});
+})();
+</script>
+</head><body>
+<header><div class="barra"><a class="logo" href="./"><span class="moneta"></span>Catombera</a><nav><a data-href="./" href="./">Catombera</a><a data-href="./support/" href="./support/" class="n1">Support</a><a data-href="./privacy/" href="./privacy/" class="n2">Privacy</a></nav>
+<select id="lingua" aria-label="Language"><option value="it">Italiano</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt-PT">Português</option><option value="nl">Nederlands</option></select></div></header>
+<main><section data-lang="it" lang="it"><h1>Catombera</h1><p class="tag">Le tue finanze personali, semplici e private.</p><div class="scheda"><p>Catombera è un'app per iPhone e Apple Watch per tenere in ordine conti, spese, entrate, budget e scadenze.</p><p>Fotografa uno scontrino e Catombera compila da sola importo, data ed esercente. Tutto avviene sul tuo telefono.</p><p>Nessuna pubblicità, nessun tracciamento. I tuoi dati restano sul tuo dispositivo e nel tuo iCloud.</p></div><p><a href="support/?lang=it">Assistenza</a> · <a href="privacy/?lang=it">Privacy</a></p></section><section data-lang="en" lang="en"><h1>Catombera</h1><p class="tag">Your personal finances, simple and private.</p><div class="scheda"><p>Catombera is an iPhone and Apple Watch app to keep accounts, expenses, income, budgets and due dates in order.</p><p>Take a photo of a receipt and Catombera fills in the amount, date and store by itself. Everything happens on your phone.</p><p>No ads, no tracking. Your data stays on your device and in your iCloud.</p></div><p><a href="support/?lang=en">Support</a> · <a href="privacy/?lang=en">Privacy</a></p></section><section data-lang="de" lang="de"><h1>Catombera</h1><p class="tag">Deine persönlichen Finanzen, einfach und privat.</p><div class="scheda"><p>Catombera ist eine App für iPhone und Apple Watch, um Konten, Ausgaben, Einnahmen, Budgets und Fälligkeiten im Blick zu behalten.</p><p>Fotografiere einen Beleg und Catombera trägt Betrag, Datum und Händler selbst ein. Alles geschieht auf deinem Telefon.</p><p>Keine Werbung, kein Tracking. Deine Daten bleiben auf deinem Gerät und in deiner iCloud.</p></div><p><a href="support/?lang=de">Support</a> · <a href="privacy/?lang=de">Datenschutz</a></p></section><section data-lang="fr" lang="fr"><h1>Catombera</h1><p class="tag">Vos finances personnelles, simples et privées.</p><div class="scheda"><p>Catombera est une app pour iPhone et Apple Watch pour garder en ordre comptes, dépenses, revenus, budgets et échéances.</p><p>Photographiez un ticket et Catombera remplit seule le montant, la date et le commerçant. Tout se passe sur votre téléphone.</p><p>Pas de publicité, pas de pistage. Vos données restent sur votre appareil et dans votre iCloud.</p></div><p><a href="support/?lang=fr">Assistance</a> · <a href="privacy/?lang=fr">Confidentialité</a></p></section><section data-lang="es" lang="es"><h1>Catombera</h1><p class="tag">Tus finanzas personales, sencillas y privadas.</p><div class="scheda"><p>Catombera es una app para iPhone y Apple Watch para tener en orden cuentas, gastos, ingresos, presupuestos y vencimientos.</p><p>Haz una foto a un tique y Catombera rellena sola el importe, la fecha y el comercio. Todo ocurre en tu teléfono.</p><p>Sin publicidad ni rastreo. Tus datos se quedan en tu dispositivo y en tu iCloud.</p></div><p><a href="support/?lang=es">Soporte</a> · <a href="privacy/?lang=es">Privacidad</a></p></section><section data-lang="pt-PT" lang="pt-PT"><h1>Catombera</h1><p class="tag">As suas finanças pessoais, simples e privadas.</p><div class="scheda"><p>O Catombera é uma app para iPhone e Apple Watch para manter em ordem contas, despesas, receitas, orçamentos e prazos.</p><p>Fotografe um talão e o Catombera preenche sozinho o valor, a data e o comerciante. Tudo acontece no seu telemóvel.</p><p>Sem publicidade nem rastreio. Os seus dados ficam no seu dispositivo e no seu iCloud.</p></div><p><a href="support/?lang=pt-PT">Suporte</a> · <a href="privacy/?lang=pt-PT">Privacidade</a></p></section><section data-lang="nl" lang="nl"><h1>Catombera</h1><p class="tag">Je persoonlijke financiën, eenvoudig en privé.</p><div class="scheda"><p>Catombera is een app voor iPhone en Apple Watch om rekeningen, uitgaven, inkomsten, budgetten en vervaldata bij te houden.</p><p>Maak een foto van een bonnetje en Catombera vult zelf bedrag, datum en winkel in. Alles gebeurt op je telefoon.</p><p>Geen advertenties, geen tracking. Je gegevens blijven op je apparaat en in je iCloud.</p></div><p><a href="support/?lang=nl">Support</a> · <a href="privacy/?lang=nl">Privacy</a></p></section></main>
+<footer>© 2026 Silvano Cavallina</footer>
+</body></html>
