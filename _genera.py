@@ -9,9 +9,9 @@ def contatto_html(l, t):
     if EMAIL:
         return f'<strong>{esc(t["contatto"])}:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a>'
     return f'<a href="{ISSUES}">{esc(SEGNALA[l])}</a> (GitHub)'
-DATA = {"it": "19 dicembre 2026", "en": "December 19, 2026", "de": "19. Dezember 2026",
-        "fr": "19 décembre 2026", "es": "19 de diciembre de 2026", "pt-PT": "19 de dezembro de 2026",
-        "nl": "19 december 2026"}
+DATA = {"it": "26 dicembre 2026", "en": "December 26, 2026", "de": "26. Dezember 2026",
+        "fr": "26 décembre 2026", "es": "26 de diciembre de 2026", "pt-PT": "26 de dezembro de 2026",
+        "nl": "26 december 2026"}
 NOMI = {"it": "Italiano", "en": "English", "de": "Deutsch", "fr": "Français", "es": "Español",
         "pt-PT": "Português", "nl": "Nederlands"}
 LINGUE = list(NOMI)
@@ -46,6 +46,7 @@ T = {
     ("Fotocamera e foto", "La fotocamera e le foto che scegli servono solo per leggere gli scontrini. Il testo viene letto sul dispositivo e l'immagine resta allegata al movimento, nei tuoi dati."),
     ("Face ID", "Il blocco con Face ID o codice usa le funzioni di sicurezza di iOS. Catombera non riceve né conserva dati biometrici."),
     ("Cambi delle valute", "Se usi valute estere, l'app scarica i tassi di cambio da servizi pubblici (Frankfurter / Banca Centrale Europea e currency-api). Viene richiesto solo il tasso; nessun tuo dato viene inviato. Come per ogni connessione internet, questi servizi possono vedere l'indirizzo IP."),
+    ("Logo dei conti", "Se scrivi l'indirizzo di un sito in un conto e tocchi \"Usa il logo del sito\", l'app scarica l'icona da quel sito, e solo in quel momento. Non viene inviato nessun tuo dato, né al sito né allo sviluppatore; come per ogni connessione internet, il sito può vedere l'indirizzo IP. Il logo resta nei tuoi dati."),
     ("Acquisti", "Abbonamenti e acquisti sono gestiti da Apple tramite l'App Store. Lo sviluppatore non riceve i tuoi dati di pagamento."),
     ("Apple Watch, widget, Siri e notifiche", "Funzionano sul tuo dispositivo: l'iPhone invia i riepiloghi al tuo Apple Watch e ai widget, e i promemoria sono notifiche locali."),
     ("Minori", "Catombera non è rivolta in modo specifico ai minori e non raccoglie dati di nessuno."),
@@ -81,6 +82,7 @@ T = {
     ("Camera and photos", "The camera and the photos you pick are used only to read receipts. The text is read on the device and the image stays attached to the transaction, in your data."),
     ("Face ID", "The Face ID or passcode lock uses iOS security features. Catombera does not receive or store biometric data."),
     ("Exchange rates", "If you use foreign currencies, the app downloads exchange rates from public services (Frankfurter / European Central Bank and currency-api). Only the rate is requested; none of your data is sent. As with any internet connection, these services can see your IP address."),
+    ("Account logos", "If you type a website address in an account and tap \"Use the website's logo\", the app downloads the icon from that website, and only at that moment. None of your data is sent, neither to the website nor to the developer; as with any internet connection, the website can see your IP address. The logo stays in your data."),
     ("Purchases", "Subscriptions and purchases are handled by Apple through the App Store. The developer does not receive your payment details."),
     ("Apple Watch, widgets, Siri and notifications", "They work on your devices: the iPhone sends summaries to your Apple Watch and widgets, and reminders are local notifications."),
     ("Children", "Catombera is not specifically directed at children and does not collect anyone's data."),
@@ -116,6 +118,7 @@ T = {
     ("Kamera und Fotos", "Die Kamera und die von dir gewählten Fotos dienen nur zum Lesen von Belegen. Der Text wird auf dem Gerät gelesen und das Bild bleibt an der Buchung, in deinen Daten."),
     ("Face ID", "Die Sperre mit Face ID oder Code nutzt die Sicherheitsfunktionen von iOS. Catombera erhält und speichert keine biometrischen Daten."),
     ("Wechselkurse", "Wenn du Fremdwährungen nutzt, lädt die App Wechselkurse von öffentlichen Diensten (Frankfurter / Europäische Zentralbank und currency-api). Abgefragt wird nur der Kurs; keine deiner Daten wird gesendet. Wie bei jeder Internetverbindung können diese Dienste die IP-Adresse sehen."),
+    ("Logos der Konten", "Wenn du bei einem Konto eine Website-Adresse eingibst und auf \"Logo der Website verwenden\" tippst, lädt die App das Symbol von dieser Website, und nur in diesem Moment. Keine deiner Daten wird gesendet, weder an die Website noch an den Entwickler; wie bei jeder Internetverbindung kann die Website die IP-Adresse sehen. Das Logo bleibt in deinen Daten."),
     ("Käufe", "Abos und Käufe werden von Apple über den App Store abgewickelt. Der Entwickler erhält keine Zahlungsdaten."),
     ("Apple Watch, Widgets, Siri und Mitteilungen", "Sie funktionieren auf deinen Geräten: Das iPhone sendet Übersichten an deine Apple Watch und die Widgets, Erinnerungen sind lokale Mitteilungen."),
     ("Kinder", "Catombera richtet sich nicht speziell an Kinder und erhebt von niemandem Daten."),
@@ -151,6 +154,7 @@ T = {
     ("Appareil photo et photos", "L'appareil photo et les photos que vous choisissez servent uniquement à lire les tickets. Le texte est lu sur l'appareil et l'image reste jointe à l'opération, dans vos données."),
     ("Face ID", "Le verrouillage par Face ID ou code utilise les fonctions de sécurité d'iOS. Catombera ne reçoit ni ne conserve de données biométriques."),
     ("Taux de change", "Si vous utilisez des devises étrangères, l'app télécharge les taux auprès de services publics (Frankfurter / Banque centrale européenne et currency-api). Seul le taux est demandé ; aucune de vos données n'est envoyée. Comme pour toute connexion internet, ces services peuvent voir l'adresse IP."),
+    ("Logos des comptes", "Si vous saisissez l'adresse d'un site dans un compte et touchez « Utiliser le logo du site », l'app télécharge l'icône depuis ce site, et seulement à ce moment-là. Aucune de vos données n'est envoyée, ni au site ni au développeur ; comme pour toute connexion internet, le site peut voir l'adresse IP. Le logo reste dans vos données."),
     ("Achats", "Abonnements et achats sont gérés par Apple via l'App Store. Le développeur ne reçoit pas vos données de paiement."),
     ("Apple Watch, widgets, Siri et notifications", "Ils fonctionnent sur vos appareils : l'iPhone envoie les résumés à votre Apple Watch et aux widgets, et les rappels sont des notifications locales."),
     ("Enfants", "Catombera ne s'adresse pas spécifiquement aux enfants et ne collecte les données de personne."),
@@ -186,6 +190,7 @@ T = {
     ("Cámara y fotos", "La cámara y las fotos que eliges sirven solo para leer tiques. El texto se lee en el dispositivo y la imagen queda adjunta al movimiento, en tus datos."),
     ("Face ID", "El bloqueo con Face ID o código usa las funciones de seguridad de iOS. Catombera no recibe ni guarda datos biométricos."),
     ("Tipos de cambio", "Si usas divisas extranjeras, la app descarga los tipos de cambio de servicios públicos (Frankfurter / Banco Central Europeo y currency-api). Solo se pide el tipo; no se envía ningún dato tuyo. Como en toda conexión a internet, estos servicios pueden ver la dirección IP."),
+    ("Logotipos de las cuentas", "Si escribes la dirección de un sitio en una cuenta y tocas \"Usar el logotipo del sitio\", la app descarga el icono de ese sitio, y solo en ese momento. No se envía ningún dato tuyo, ni al sitio ni al desarrollador; como en toda conexión a internet, el sitio puede ver la dirección IP. El logotipo queda en tus datos."),
     ("Compras", "Las suscripciones y compras las gestiona Apple a través del App Store. El desarrollador no recibe tus datos de pago."),
     ("Apple Watch, widgets, Siri y notificaciones", "Funcionan en tus dispositivos: el iPhone envía los resúmenes a tu Apple Watch y a los widgets, y los recordatorios son notificaciones locales."),
     ("Menores", "Catombera no está dirigida específicamente a menores y no recoge datos de nadie."),
@@ -221,6 +226,7 @@ T = {
     ("Câmara e fotografias", "A câmara e as fotografias que escolhe servem apenas para ler talões. O texto é lido no dispositivo e a imagem fica anexada ao movimento, nos seus dados."),
     ("Face ID", "O bloqueio com Face ID ou código usa as funções de segurança do iOS. O Catombera não recebe nem guarda dados biométricos."),
     ("Câmbios", "Se usar moedas estrangeiras, a app descarrega as taxas de câmbio de serviços públicos (Frankfurter / Banco Central Europeu e currency-api). Só é pedida a taxa; nenhum dado seu é enviado. Como em qualquer ligação à internet, estes serviços podem ver o endereço IP."),
+    ("Logótipos das contas", "Se escrever o endereço de um site numa conta e tocar em \"Usar o logótipo do site\", a app descarrega o ícone desse site, e só nesse momento. Nenhum dado seu é enviado, nem ao site nem ao programador; como em qualquer ligação à internet, o site pode ver o endereço IP. O logótipo fica nos seus dados."),
     ("Compras", "As assinaturas e compras são geridas pela Apple através da App Store. O programador não recebe os seus dados de pagamento."),
     ("Apple Watch, widgets, Siri e notificações", "Funcionam nos seus dispositivos: o iPhone envia os resumos para o seu Apple Watch e para os widgets, e os lembretes são notificações locais."),
     ("Menores", "O Catombera não se destina especificamente a menores e não recolhe dados de ninguém."),
@@ -256,6 +262,7 @@ T = {
     ("Camera en foto's", "De camera en de foto's die je kiest worden alleen gebruikt om bonnetjes te lezen. De tekst wordt op het apparaat gelezen en de afbeelding blijft bij de transactie, in je gegevens."),
     ("Face ID", "De vergrendeling met Face ID of code gebruikt de beveiligingsfuncties van iOS. Catombera ontvangt en bewaart geen biometrische gegevens."),
     ("Wisselkoersen", "Als je vreemde valuta gebruikt, haalt de app wisselkoersen op bij openbare diensten (Frankfurter / Europese Centrale Bank en currency-api). Alleen de koers wordt opgevraagd; er worden geen gegevens van jou verstuurd. Zoals bij elke internetverbinding kunnen deze diensten het IP-adres zien."),
+    ("Logo's van rekeningen", "Als je bij een rekening een websiteadres invult en op \"Logo van de website gebruiken\" tikt, haalt de app het pictogram op van die website, en alleen op dat moment. Er worden geen gegevens van jou verstuurd, niet naar de website en niet naar de ontwikkelaar; zoals bij elke internetverbinding kan de website het IP-adres zien. Het logo blijft in jouw gegevens."),
     ("Aankopen", "Abonnementen en aankopen worden door Apple via de App Store afgehandeld. De ontwikkelaar ontvangt geen betaalgegevens."),
     ("Apple Watch, widgets, Siri en meldingen", "Ze werken op je apparaten: de iPhone stuurt overzichten naar je Apple Watch en de widgets, en herinneringen zijn lokale meldingen."),
     ("Kinderen", "Catombera is niet specifiek op kinderen gericht en verzamelt van niemand gegevens."),
